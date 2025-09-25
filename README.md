@@ -1,0 +1,2 @@
+# Study.buddy
+Easy studying 😉
